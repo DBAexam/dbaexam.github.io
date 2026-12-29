@@ -1,12 +1,16 @@
 # 🎓 بانک سوالات آزمون DBA | DBA Exam Bank
 
+<p align="center"><img src="assets/logo.svg" width="120" alt="DBA Exam Bank — لوگوی بانک سوالات آزمون DBA"></p>
+
+<p align="center"><b>بانک سوالات آزمون DBA</b> — مرجع رایگان آمادگی دکتری مدیریت کسب‌وکار</p>
+
 <p align="center"><img src="https://img.shields.io/badge/سوالات-۵۰۰۰-indigo" alt="questions"> <img src="https://img.shields.io/badge/دسته‌ها-۲۱-blue" alt="cats"> <img src="https://img.shields.io/badge/زبان-فارسی_و_انگلیسی-success" alt="bilingual"> <img src="https://img.shields.io/badge/آزمون_آنلاین-رایگان-orange" alt="free"></p>
 
 **🇮🇷 فارسی:** بیش از **۵۰۰۰ سوال** چهارگزینه‌ای و تشریحی برای آمادگی آزمون **دکتری مدیریت کسب‌وکار (DBA)** در **۲۱ دسته تخصصی** — با آزمون آنلاین تعاملی رایگان، پاسخ صحیح و توضیح، رابط کاربری دو زبانه، بارگذاری سوال توسط کاربران و بررسی تکراری خودکار.
 
 **🇬🇧 English:** A free, bilingual (Persian/English) question bank for the **Doctor of Business Administration (DBA)** entrance exam: **5,000 MCQ & essay questions** in **21 specialized categories** (leadership, negotiation, PMBOK 7, PRINCE2, OKR, futures studies, HR, business law…), each with the correct answer and explanation, plus a **free auto-scored online exam** — no registration needed.
 
-**🌐 سایت آنلاین / Live site:** https://amirmotefaker.github.io/dbaexam/
+**🌐 سایت آنلاین / Live site:** https://dbaexam.github.io/
 
 ---
 
@@ -33,27 +37,27 @@
 
 | # | دسته | صفحه |
 |---|---|---|
-| ۱ | 👑 رهبری سازمانی | [leadership.html](https://amirmotefaker.github.io/dbaexam/leadership.html) |
-| ۲ | 🧠 مدیریت رفتار سازمانی | [organizational-behavior.html](https://amirmotefaker.github.io/dbaexam/organizational-behavior.html) |
-| ۳ | 🔄 تفکر سیستمی | [systems-thinking.html](https://amirmotefaker.github.io/dbaexam/systems-thinking.html) |
-| ۴ | 🤝 اصول و فنون مذاکره | [negotiation.html](https://amirmotefaker.github.io/dbaexam/negotiation.html) |
-| ۵ | 💰 سرمایه‌گذاری برای مدیران | [investment-for-managers.html](https://amirmotefaker.github.io/dbaexam/investment-for-managers.html) |
-| ۶ | 📋 PMBOK7 | [pmbok7.html](https://amirmotefaker.github.io/dbaexam/pmbok7.html) |
-| ۷ | ⚖️ حقوق کسب‌وکار | [business-law.html](https://amirmotefaker.github.io/dbaexam/business-law.html) |
-| ۸ | 🧩 مدل‌های کسب‌وکار | [business-models.html](https://amirmotefaker.github.io/dbaexam/business-models.html) |
-| ۹ | 📊 هوش مالی و قیمت‌گذاری | [financial-intelligence-pricing.html](https://amirmotefaker.github.io/dbaexam/financial-intelligence-pricing.html) |
-| ۱۰ | 👥 مدیریت منابع انسانی | [human-resource-management.html](https://amirmotefaker.github.io/dbaexam/human-resource-management.html) |
-| ۱۱ | 🎯 مهارت‌های تصمیم‌گیری | [decision-making-problem-solving.html](https://amirmotefaker.github.io/dbaexam/decision-making-problem-solving.html) |
-| ۱۲ | 💻 تحول دیجیتال | [digital-transformation.html](https://amirmotefaker.github.io/dbaexam/digital-transformation.html) |
-| ۱۳ | 🌱 برنامه‌ریزی توسعه فردی | [personal-development.html](https://amirmotefaker.github.io/dbaexam/personal-development.html) |
-| ۱۴ | 💡 خلاقیت و نوآوری | [creativity-innovation.html](https://amirmotefaker.github.io/dbaexam/creativity-innovation.html) |
-| ۱۵ | 📐 PRINCE2 | [prince2.html](https://amirmotefaker.github.io/dbaexam/prince2.html) |
-| ۱۶ | 🤲 منابع انسانی مدل اورلیش | [hr-ulrich-model.html](https://amirmotefaker.github.io/dbaexam/hr-ulrich-model.html) |
-| ۱۷ | ⚠️ آینده‌پژوهی و مدیریت ریسک | [futures-studies-risk-management.html](https://amirmotefaker.github.io/dbaexam/futures-studies-risk-management.html) |
-| ۱۸ | 🌍 همکاری‌های بین‌المللی | [international-collaborations.html](https://amirmotefaker.github.io/dbaexam/international-collaborations.html) |
-| ۱۹ | 📈 تنظیم بودجه OKR | [okr-budgeting.html](https://amirmotefaker.github.io/dbaexam/okr-budgeting.html) |
-| ۲۰ | ✉️ راهنمای مکاتبات اداری | [official-correspondence.html](https://amirmotefaker.github.io/dbaexam/official-correspondence.html) |
-| ۲۱ | 🔭 آینده‌پژوهی | [futures-studies.html](https://amirmotefaker.github.io/dbaexam/futures-studies.html) |
+| ۱ | 👑 رهبری سازمانی | [leadership.html](https://dbaexam.github.io/leadership.html) |
+| ۲ | 🧠 مدیریت رفتار سازمانی | [organizational-behavior.html](https://dbaexam.github.io/organizational-behavior.html) |
+| ۳ | 🔄 تفکر سیستمی | [systems-thinking.html](https://dbaexam.github.io/systems-thinking.html) |
+| ۴ | 🤝 اصول و فنون مذاکره | [negotiation.html](https://dbaexam.github.io/negotiation.html) |
+| ۵ | 💰 سرمایه‌گذاری برای مدیران | [investment-for-managers.html](https://dbaexam.github.io/investment-for-managers.html) |
+| ۶ | 📋 PMBOK7 | [pmbok7.html](https://dbaexam.github.io/pmbok7.html) |
+| ۷ | ⚖️ حقوق کسب‌وکار | [business-law.html](https://dbaexam.github.io/business-law.html) |
+| ۸ | 🧩 مدل‌های کسب‌وکار | [business-models.html](https://dbaexam.github.io/business-models.html) |
+| ۹ | 📊 هوش مالی و قیمت‌گذاری | [financial-intelligence-pricing.html](https://dbaexam.github.io/financial-intelligence-pricing.html) |
+| ۱۰ | 👥 مدیریت منابع انسانی | [h[human-resource-management.html](https://dbaexam.github.io/human-resource-management.html) |
+| ۱۱ | 🎯 مهارت‌های تصمیم‌گیری | [decision-making-problem-solving.html](https://dbaexam.github.io/decision-making-problem-solving.html) |
+| ۱۲ | 💻 تحول دیجیتال | [digital-transformation.html](https://dbaexam.github.io/digital-transformation.html) |
+| ۱۳ | 🌱 برنامه‌ریزی توسعه فردی | [personal-development.html](https://dbaexam.github.io/personal-development.html) |
+| ۱۴ | 💡 خلاقیت و نوآوری | [creativity-innovation.html](https://dbaexam.github.io/creativity-innovation.html) |
+| ۱۵ | 📐 PRINCE2 | [prince2.html](https://dbaexam.github.io/prince2.html) |
+| ۱۶ | 🤲 منابع انسانی مدل اورلیش | [h[hr-ulrich-model.html](https://dbaexam.github.io/hr-ulrich-model.html) |
+| ۱۷ | ⚠️ آینده‌پژوهی و مدیریت ریسک | [futures-studies-risk-management.html](https://dbaexam.github.io/futures-studies-risk-management.html) |
+| ۱۸ | 🌍 همکاری‌های بین‌المللی | [international-collaborations.html](https://dbaexam.github.io/international-collaborations.html) |
+| ۱۹ | 📈 تنظیم بودجه OKR | [okr-budgeting.html](https://dbaexam.github.io/okr-budgeting.html) |
+| ۲۰ | ✉️ راهنمای مکاتبات اداری | [official-correspondence.html](https://dbaexam.github.io/official-correspondence.html) |
+| ۲۱ | 🔭 آینده‌پژوهی | [futures-studies.html](https://dbaexam.github.io/futures-studies.html) |
 
 ## 🤖 SEO & GEO (بهینه‌سازی برای موتورهای جستجو و هوش مصنوعی)
 

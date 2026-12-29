@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ---------------------------------------------------------------
 # انتشار یک‌فرمانی بانک سوالات DBA روی GitHub Pages
-# AmirMotefaker/dba-exam-bank
+# DBAexam/DBAexam.github.io
 #
 # استفاده (روی سیستم خودتان، کنار فایل index.html):
 #   bash deploy.sh            ← با git محلی (اگر گیت‌هاب شما لاگین است)
@@ -10,7 +10,7 @@
 # ---------------------------------------------------------------
 set -euo pipefail
 
-REPO="AmirMotefaker/dba-exam-bank"
+REPO="DBAexam/DBAexam.github.io"
 REPO_URL="https://github.com/$REPO.git"
 
 cd "$(dirname "$0")"
@@ -42,7 +42,7 @@ def api(url, data=None, method="GET"):
 
 for path in ["index.html", "README.md"]:
     content = base64.b64encode(open(path, "rb").read()).decode()
-    body = {"message": f"Add {path} — بانک سوالات DBA (1058 سوال، 21 دسته)",
+    body = {"message": f"Add {path} — بانک سوالات DBA (5000 سوال، 21 دسته)",
             "content": content}
     try:
         old = api(f"https://api.github.com/repos/{repo}/contents/{path}")
@@ -67,7 +67,7 @@ except Exception as e:
 
 PY
   echo "==> انجام شد! چند لحظه بعد این آدرس زنده است:"
-  echo "    https://amirmotefaker.github.io/dba-exam-bank/"
+  echo "    https://dbaexam.github.io/"
 else
   echo "==> حالت git محلی"
   git init -b main 2>/dev/null || git init
@@ -80,5 +80,5 @@ else
   echo "==> حالا فقط Pages را فعال کنید (۲ کلیک):"
   echo "    https://github.com/$REPO/settings/pages"
   echo "    Branch: main  |  Folder: /(root)  →  Save"
-  echo "    لینک نهایی: https://amirmotefaker.github.io/dba-exam-bank/"
+  echo "    لینک نهایی: https://dbaexam.github.io/"
 fi
