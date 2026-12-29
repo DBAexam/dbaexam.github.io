@@ -184,7 +184,7 @@ const I18N = {
     show_answer: 'Show correct answer', answer_is: 'Answer: option', explanation: 'Explanation:',
     show_essay_answer: 'Show sample answer', del_q: '🗑 Delete this question', deleted_toast: 'Question deleted',
     hero_h1: '🎯 DBA Exam Bank',
-    hero_sub: 'Over 5,000 MCQ & essay questions in 21 specialized categories , with an interactive online exam, accurate answers and explanations; from leadership and negotiation to PMBOK7, PRINCE2, OKR and futures studies',
+    hero_sub: 'Over 5,000 MCQ & essay questions in 21 specialized categories, with an interactive online exam, accurate answers and explanations; from leadership and negotiation to PMBOK7, PRINCE2, OKR and futures studies',
     cta_start: '📝 Start exam', cta_browse: '🗂 Browse categories', cta_upload: '⬆️ Upload question',
     st_q: 'Questions', st_mcq: 'MCQ', st_essay: 'Essay', st_cat: 'Categories',
     feat_title: '✨ Features', feat_all: 'All categories ←', featured_title: '🔥 Featured categories',
@@ -193,7 +193,7 @@ const I18N = {
     f3_t: 'Upload new questions', f3_d: 'Send your questions as image, PDF, Word or text; automatic duplicate checking',
     f4_t: 'Dark mode & mobile', f4_d: 'Fully responsive design with dark mode for comfortable studying anywhere',
     card_exam: '📝 Exam', card_review: 'Review questions', qs_word: 'questions', mcq_word: 'MCQ', essay_word: 'essay',
-    cats_title: '🗂 All categories', cats_hint: 'Click any category to open its dedicated page with the full question text and answers , or take an exam from it directly.',
+    cats_title: '🗂 All categories', cats_hint: 'Click any category to open its dedicated page with the full question text and answers, or take an exam from it directly.',
     my_uploads: 'My uploaded questions', view: 'View',
     loading_data: '⏳ Loading the question bank…',
     seg_all: 'All', seg_mcq: 'MCQ', seg_essay: 'Essay', more: 'Show more ↓',
@@ -205,7 +205,7 @@ const I18N = {
     lbl_mode: '📖 Exam mode', mode_mcq: 'MCQ exam (auto scoring)', mode_essay: 'Essay review (show sample answers)',
     notice_end: '💡 At the end of the exam, the correct answer and explanation of each question are shown for review.',
     btn_start: '🚀 Start exam', btn_loading: '⏳ Preparing…', no_mcq_toast: 'This category has no MCQ questions', no_essay_toast: 'This category has no essay questions',
-    q_of: 'Question {i} of {n}', btn_quit: '✖ End', q_no: 'Question {i}', review_no: 'Essay review , question {i}',
+    q_of: 'Question {i} of {n}', btn_quit: '✖ End', q_no: 'Question {i}', review_no: 'Essay review, question {i}',
     show_sample: '👁 Show sample answer', btn_prev: '← Previous', btn_next: 'Next →',
     btn_finish: '✅ Finish & see result', btn_done_review: '✅ Finish review', review_done_toast: 'Review finished ✔',
     quit_confirm: 'Leave the exam unfinished? No result will be saved.',
@@ -231,7 +231,7 @@ const I18N = {
     bad_format: 'Unsupported file format',
     fail_msg: '⚠️ File processing failed ({err}).<br>If you are offline or the CDN is unreachable, paste the text manually in the box below.',
     no_structure: '⚠️ No question/answer structure detected in the text.<br>Suggested format: start each question with a number and mark options with “A) B) C) D)” or answers with “A:”.<br>You can edit the text above and click “Analyze” again.',
-    analyzed: '✅ Analysis done , source: <b>{src}</b><br>{m} MCQ and {e} essay questions detected. Checking for duplicates…',
+    analyzed: '✅ Analysis done, source: <b>{src}</b><br>{m} MCQ and {e} essay questions detected. Checking for duplicates…',
     report_title: '📋 Duplicate check report', chip_new: '🆕 Unique: {n}', chip_dup: '♻️ Duplicates: {n}',
     tag_dup: 'Duplicate', tag_new: 'New', similar_to: 'Similar to an existing question: “{q}…” ({p}% similarity)',
     btn_save: '💾 Save {n} new questions', btn_send_gh: '📮 Submit for inclusion in the main bank',
@@ -247,20 +247,20 @@ const I18N = {
     about_link_contact: 'For direct contact, question suggestions or error reports, visit the “Contact us” page ←',
     about_link_dba: 'The zero-to-one-hundred DBA guide ←',
     about_hero_t: 'A clear, confident path to the DBA exam',
-    about_hero_p: 'A free, open question bank for the Doctor of Business Administration (DBA) exam , built for candidates who prepare through real practice, not just reading.',
+    about_hero_p: 'A free, open question bank for the Doctor of Business Administration (DBA) exam, built for candidates who prepare through real practice, not just reading.',
     about_st_q: 'Questions', about_st_c: 'Categories', about_st_f: 'Free', about_st_d: 'days a week updated',
     about_m1_t: 'Practice-first', about_m1_p: 'Interactive online exam with automatic scoring; the answer and explanation of every question is revealed at the end',
     about_m2_t: 'Reference-based', about_m2_p: 'Questions compiled from reference works (Drucker, Porter, Kotler, Senge, Ulrich, PMBOK & PRINCE2, etc.)',
-    about_m3_t: 'Offline-friendly', about_m3_p: 'Lightweight, responsive design with dark mode , study anywhere, on any device',
+    about_m3_t: 'Offline-friendly', about_m3_p: 'Lightweight, responsive design with dark mode, study anywhere, on any device',
     about_m4_t: 'Community-driven', about_m4_p: 'Anyone can submit questions; an automatic duplicate check runs before publication',
     about_j_title: 'How the project grew',
     about_j1_t: 'Collecting sources', about_j1_p: 'Reviewing reference texts and sample DBA questions, selecting 21 specialized areas',
     about_j2_t: 'Compiling & verifying', about_j2_p: 'Writing 5,000 MCQ and essay questions with suggested answers and explanations',
-    about_j3_t: 'Building the platform', about_j3_p: 'Building the website and Android app with online exam, search and dark mode , entirely free',
+    about_j3_t: 'Building the platform', about_j3_p: 'Building the website and Android app with online exam, search and dark mode, entirely free',
     about_j4_t: 'Community growth', about_j4_p: 'Candidate-submitted questions and continuous bank updates',
     /* ---------- Contact page ---------- */
     contact_hero_t: '📞 Contact us',
-    contact_hero_p: 'For new question suggestions, error reports, collaboration or anything else , reach us through whichever channel you prefer; we usually reply quickly.',
+    contact_hero_p: 'For new question suggestions, error reports, collaboration or anything else, reach us through whichever channel you prefer; we usually reply quickly.',
     ct_phone_t: 'Phone', ct_phone_s: 'Saturday–Thursday, 9:00–18:00',
     ct_wa_t: 'WhatsApp', ct_wa_s: 'Direct chat',
     ct_tg_t: 'Telegram', ct_tg_s: 'Fastest way to reach us',
@@ -359,15 +359,15 @@ function setLang(l) {
   else { applyI18n(); rerender(); }
 }
 const PAGES_TITLES = {
-  'index.html': ['بانک سوالات آزمون DBA ، ۵۰۰۰ سوال در ۲۱ دسته با آزمون آنلاین رایگان', 'DBA Exam Bank , 5,000 Questions in 21 Categories with Free Online Exam'],
-  'cats.html': ['همه دسته‌بندی‌های بانک سوالات DBA ، ۲۱ دسته تخصصی با سوال و پاسخ', 'All Question Categories , 21 Specialized DBA Categories with Answers'],
-  'exam.html': ['آزمون آنلاین DBA ، آزمون تستی و مرور تشریحی از ۲۱ دسته', 'Online DBA Exam , MCQ Test & Essay Review from 21 Categories'],
+  'index.html': ['بانک سوالات آزمون DBA ، ۵۰۰۰ سوال در ۲۱ دسته با آزمون آنلاین رایگان', 'DBA Exam Bank, 5,000 Questions in 21 Categories with Free Online Exam'],
+  'cats.html': ['همه دسته‌بندی‌های بانک سوالات DBA ، ۲۱ دسته تخصصی با سوال و پاسخ', 'All Question Categories, 21 Specialized DBA Categories with Answers'],
+  'exam.html': ['آزمون آنلاین DBA ، آزمون تستی و مرور تشریحی از ۲۱ دسته', 'Online DBA Exam, MCQ Test & Essay Review from 21 Categories'],
   'search.html': ['جستجو در ۵۰۰۰ سوال بانک DBA', 'Search 5,000 DBA Bank Questions'],
-  'upload.html': ['بارگذاری سوال جدید ، بانک سوالات آزمون DBA', 'Upload a New Question , DBA Exam Bank'],
-  'my.html': ['سوالات بارگذاری‌شده من ، بانک سوالات آزمون DBA', 'My Uploaded Questions , DBA Exam Bank'],
-  'about.html': ['درباره بانک سوالات آزمون DBA ، منابع و دقت پاسخ‌ها', 'About the DBA Exam Bank , Sources & Answer Accuracy'],
-  'contact.html': ['تماس با ما ، بانک سوالات آزمون DBA', 'Contact Us , DBA Exam Bank'],
-  'dba.html': ['DBA چیست؟ صفر تا صد دکتری مدیریت کسب‌وکار ، بانک سوالات آزمون DBA', 'What is a DBA? The Zero-to-Hundred Guide , DBA Exam Bank'],
+  'upload.html': ['بارگذاری سوال جدید ، بانک سوالات آزمون DBA', 'Upload a New Question, DBA Exam Bank'],
+  'my.html': ['سوالات بارگذاری‌شده من ، بانک سوالات آزمون DBA', 'My Uploaded Questions, DBA Exam Bank'],
+  'about.html': ['درباره بانک سوالات آزمون DBA ، منابع و دقت پاسخ‌ها', 'About the DBA Exam Bank, Sources & Answer Accuracy'],
+  'contact.html': ['تماس با ما ، بانک سوالات آزمون DBA', 'Contact Us, DBA Exam Bank'],
+  'dba.html': ['DBA چیست؟ صفر تا صد دکتری مدیریت کسب‌وکار ، بانک سوالات آزمون DBA', 'What is a DBA? The Zero-to-Hundred Guide, DBA Exam Bank'],
 };
 function applyI18n() {
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
@@ -538,7 +538,7 @@ function qCardMCQ(m, opts = {}) {
     <p class="q-text">${esc(qQ(m))}</p></div>
     <div class="opts">${qO(m).map((o, j) => `<div class="opt" data-j="${j}" role="button" tabindex="0"><span class="no">${optLetter(j)}</span>${esc(o)}</div>`).join('')}</div>
     <details class="ans"><summary>${t('show_answer')}</summary>
-      <div class="ans-box"><span class="exp-title">${t('explanation')}</span>${esc(qX(m) || '،')}</div>
+      <div class="ans-box"><span class="exp-title">${t('explanation')}</span>${esc(qX(m) || ', ')}</div>
     </details>`;
   if (opts.delId != null) inner += `<div style="padding:0 18px 14px"><button class="btn btn-danger" data-del="${opts.delId}" style="padding:7px 16px;font-size:.8rem">${t('del_q')}</button></div>`;
   c.innerHTML = inner;
@@ -571,7 +571,7 @@ function qCardEssay(e, opts = {}) {
     <span class="badge">${t('badge_essay')}</span>${opts.user ? `<span class="badge user">${t('badge_user')}</span>` : ''}
     <p class="q-text">${esc(qQ(e))}</p></div>
     <details class="ans"><summary>${t('show_essay_answer')}</summary>
-      <div class="ans-box">${esc(qA(e) || '،')}</div>
+      <div class="ans-box">${esc(qA(e) || ', ')}</div>
     </details>
     ${opts.delId != null ? `<div style="padding:0 18px 14px"><button class="btn btn-danger" data-del="${opts.delId}" style="padding:7px 16px;font-size:.8rem">${t('del_q')}</button></div>` : ''}`;
   return c;
@@ -901,7 +901,7 @@ function renderEssayStep() {
       <div class="q-no">${t('review_no', { i: num(ex.idx + 1) })}</div>
       <p class="q-txt">${esc(qQ(e))}</p>
       <details class="ans" style="padding:0"><summary>${t('show_sample')}</summary>
-        <div class="ans-box">${esc(qA(e) || '،')}</div>
+        <div class="ans-box">${esc(qA(e) || ', ')}</div>
       </details>
       <div class="exam-nav">
         <button class="btn" id="examPrev" ${ex.idx === 0 ? 'disabled' : ''}>${t('btn_prev')}</button>
@@ -987,7 +987,7 @@ function renderExamResult() {
     }).join('')}
       </div>
       <div style="padding:10px 18px 16px">
-        <div class="ans-box" style="margin:0"><span class="exp-title">${t('explanation')}</span>${esc(qX(q) || '،')}</div>
+        <div class="ans-box" style="margin:0"><span class="exp-title">${t('explanation')}</span>${esc(qX(q) || ', ')}</div>
       </div>`;
     list.appendChild(c);
   });
@@ -1261,12 +1261,12 @@ async function processExtractedText(text, source, catId) {
 
   $('#sendGhBtn').addEventListener('click', () => {
     const sel = $('#upCat');
-    const catLabel = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : '،';
+    const catLabel = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : ', ';
     const lines = newOnes.map(r => {
       if (r.type === 'mcq') {
         return `، تستی: ${r.item.q}\n` + r.item.opts.map((o, j) => `${['الف', 'ب', 'ج', 'د'][j]}) ${o}`).join('\n') + `\nپاسخ: ${['الف', 'ب', 'ج', 'د'][r.item.ans == null ? 0 : r.item.ans]}`;
       }
-      return `، تشریحی: ${r.item.q}\nپاسخ: ${r.item.a || '،'}`;
+      return `، تشریحی: ${r.item.q}\nپاسخ: ${r.item.a || ', '}`;
     }).join('\n\n');
     const body = `سلام، می‌خواهم سوالات زیر را به بانک سوالات آزمون DBA اضافه کنید.\nمنبع فایل: ${source}\nدسته پیشنهادی: ${catLabel}\n\n${lines}`;
     const url = 'https://github.com/AmirMotefaker/dbaexam/issues/new?title=' + encodeURIComponent('ارسال سوال جدید از طریق سایت') + '&body=' + encodeURIComponent(body.slice(0, 7000));
